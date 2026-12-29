@@ -1,8 +1,8 @@
 {
-  "Version": "1.7.3.1",
-  "updateInfoUrl": "https://raw.githubusercontent.com/165123wdca/FufuLauncher-Optimized/main/Update.html",
+  "Version": "1.7.3.2",
+  "updateInfoUrl": "https://gcore.jsdelivr.net/gh/165123wdca/FufuLauncher-Optimized@main/Update.html",
   "PreReleaseVersion": "",
   "PreReleaseUpdateInfoUrl": "",
   "AssetName": "_._20261227.exe",
-  "Sha256": "17E80D3FA408F299FD6DE6DF6672BF1AE84434816566A20221A298D91F1E6E9D"
+  "Sha256": "5B0FE0C93DBE9A3435764DA47B7ABBFFAC46E9269180F9B9FAB922C6C74A64ED"
 }
